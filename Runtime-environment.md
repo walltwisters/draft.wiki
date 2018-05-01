@@ -55,4 +55,8 @@ Host: localhost
 Port: 9000  
 
 Project Properties/Browser
-Browser: Chrome with Netbeans Connector
+Browser: Chrome with Netbeans Connector  
+
+Cf. https://xdebug.org/docs/remote  
+for XDEBUG documentation
+
