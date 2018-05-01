@@ -7,6 +7,7 @@ In /etc/hosts add line
 127.0.0.1 <TAB> walltwisters
 
 In apaches' virtual host config: /usr/local/etc/httpd/extra/httpd-vhosts.conf
+`
 <VirtualHost *:8080>
     ServerAdmin webmaster@dummy-host.example.com
     DocumentRoot "/Users/toivo/NetBeansProjects/adams/draft/app/public"
@@ -14,6 +15,7 @@ In apaches' virtual host config: /usr/local/etc/httpd/extra/httpd-vhosts.conf
     ErrorLog "/usr/local/var/log/httpd/walltwisters-error_log"
     CustomLog "/usr/local/var/log/httpd/walltwisters-access_log" common
 </VirtualHost>
+`
 
 Directory access + url rewrite
 Assure following two lines are uncommented:
